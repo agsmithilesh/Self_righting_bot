@@ -6,7 +6,7 @@ Drop the bot from a random 3D orientation, let it bounce and settle on the groun
 
 ## Demo
 
-[self-righting demo](media/self_adjust.gif)
+![self-righting demo](media/self_adjust.gif)
 
 ## What the bot actually does
 
@@ -19,7 +19,6 @@ From there, the loop runs at 50 Hz (simulating a microcontroller updating two SG
 3. **Switches to hold mode** — once it stays upright (`R33 > 0.95`) for 12 consecutive steps, the controller stops running the policy and eases both servos back toward `0` so the bot sits still instead of twitching.
 4. **Recovers if knocked over** — if anything tips it past `R33 < 0.7`, control hands right back to the policy to self-right again.
 
-<!-- Optional: add a second GIF here showing bad landing -> flip -> hold mode, or early training vs final policy -->
 
 ## How training & evaluation work
 
