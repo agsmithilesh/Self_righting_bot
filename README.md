@@ -6,7 +6,7 @@ Drop the bot from a random 3D orientation, let it bounce and settle on the groun
 
 ## Demo
 
-<!-- Add your main demo GIF here, e.g. ![self-righting demo](assets/demo.gif) -->
+[self-righting demo](media/self_adjust.gif)
 
 ## What the bot actually does
 

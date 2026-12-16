@@ -10,13 +10,13 @@ from agent import SelfRightingEnv
 if len(sys.argv) > 1:
     path = sys.argv[1]
 else:
-    path = max(glob.glob("checkpoints/*.zip"), key=os.path.getmtime)
+    path = "ppo_final.zip"
 print("watching:", path)
 
 model = PPO.load(path)
 env = SelfRightingEnv(render_mode="human")
 
-N_EPISODES = 10
+N_EPISODES = 20
 for episode in range(N_EPISODES):
     obs, _ = env.reset()
     start = env.data.xmat[env.base_id][8]  # R33 after settling (1 = upright, -1 = inverted)

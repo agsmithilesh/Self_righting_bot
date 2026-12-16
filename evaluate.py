@@ -3,7 +3,7 @@ import os
 from stable_baselines3 import PPO
 from agent import SelfRightingEnv
 
-latest = max(glob.glob("checkpoints/*.zip"), key=os.path.getmtime)
+latest = "ppo_final.zip"
 print("evaluating:", latest)
 model = PPO.load(latest)
 env = SelfRightingEnv()
